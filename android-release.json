@@ -1,27 +1,28 @@
 {
   "packageName": "com.kaoyan.vocabreview.study",
-  "versionCode": 25,
-  "versionName": "1.24",
+  "versionCode": 26,
+  "versionName": "1.25",
   "changes": [
-    "ARFD复习换用更自然的离线美式语音，重新生成单句、整段和原版 PDF 音频。",
-    "专业缩写按字母读出，播放支持原有六档语速和保持音高。"
+    "ARFD复习新增中文直译版。中文直接沿用原 PDF，英文按照中文信息顺序直译。",
+    "10 页共 87 段中文，直译英文支持离线美式逐句点读、整段朗读与六档语速。"
   ],
-  "apkFileName": "kaoyan-vocab-1.24.apk",
+  "apkFileName": "kaoyan-vocab-1.25.apk",
   "apkParts": [
-    "android-releases/kaoyan-vocab-aep-1.24-1.bin",
-    "android-releases/kaoyan-vocab-aep-1.24-2.bin",
-    "android-releases/kaoyan-vocab-aep-1.24-3.bin",
-    "android-releases/kaoyan-vocab-aep-1.24-4.bin",
-    "android-releases/kaoyan-vocab-aep-1.24-5.bin",
-    "android-releases/kaoyan-vocab-aep-1.24-6.bin",
-    "android-releases/kaoyan-vocab-aep-1.24-7.bin",
-    "android-releases/kaoyan-vocab-aep-1.24-8.bin",
-    "android-releases/kaoyan-vocab-aep-1.24-9.bin",
-    "android-releases/kaoyan-vocab-aep-1.24-10.bin",
-    "android-releases/kaoyan-vocab-aep-1.24-11.bin",
-    "android-releases/kaoyan-vocab-aep-1.24-12.bin",
-    "android-releases/kaoyan-vocab-aep-1.24-13.bin"
+    "android-releases/kaoyan-vocab-aep-1.25-1.bin",
+    "android-releases/kaoyan-vocab-aep-1.25-2.bin",
+    "android-releases/kaoyan-vocab-aep-1.25-3.bin",
+    "android-releases/kaoyan-vocab-aep-1.25-4.bin",
+    "android-releases/kaoyan-vocab-aep-1.25-5.bin",
+    "android-releases/kaoyan-vocab-aep-1.25-6.bin",
+    "android-releases/kaoyan-vocab-aep-1.25-7.bin",
+    "android-releases/kaoyan-vocab-aep-1.25-8.bin",
+    "android-releases/kaoyan-vocab-aep-1.25-9.bin",
+    "android-releases/kaoyan-vocab-aep-1.25-10.bin",
+    "android-releases/kaoyan-vocab-aep-1.25-11.bin",
+    "android-releases/kaoyan-vocab-aep-1.25-12.bin",
+    "android-releases/kaoyan-vocab-aep-1.25-13.bin",
+    "android-releases/kaoyan-vocab-aep-1.25-14.bin"
   ],
-  "apkSize": 104871971,
-  "apkSha256": "9bd3c6b8668e9d0634b3aeb3a92917491738ee32ad4f484da1e3d3af09a66b34"
+  "apkSize": 114663790,
+  "apkSha256": "5b900583d101f3893cb3e27710d36573beb01453a6dc5b50d55a2c50bc6bd7e1"
 }
