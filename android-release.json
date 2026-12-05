@@ -1,26 +1,26 @@
 {
   "packageName": "com.kaoyan.vocabreview.study",
-  "versionCode": 21,
-  "versionName": "1.20",
+  "versionCode": 22,
+  "versionName": "1.21",
   "changes": [
-    "专区更名为 ARFD复习。",
-    "新增六个分类、三十条中英对照复习要点。每句英文都可离线美式点读，每条要点都能跳到原版页。",
-    "原版 PDF 可逐页查看、放大，也可打开逐句点读列表。"
+    "ARFD复习默认打开完整原版 PDF。保留上传 PDF 的文字、图表、标色和排版。",
+    "直接点原页上的英文句子，离线听美式发音。跨行的句子点任意一行即可朗读整句。",
+    "放大原页后仍可逐句点读。"
   ],
-  "apkFileName": "kaoyan-vocab-1.20.apk",
+  "apkFileName": "kaoyan-vocab-1.21.apk",
   "apkParts": [
-    "android-releases/kaoyan-vocab-aep-1.20-1.bin",
-    "android-releases/kaoyan-vocab-aep-1.20-2.bin",
-    "android-releases/kaoyan-vocab-aep-1.20-3.bin",
-    "android-releases/kaoyan-vocab-aep-1.20-4.bin",
-    "android-releases/kaoyan-vocab-aep-1.20-5.bin",
-    "android-releases/kaoyan-vocab-aep-1.20-6.bin",
-    "android-releases/kaoyan-vocab-aep-1.20-7.bin",
-    "android-releases/kaoyan-vocab-aep-1.20-8.bin",
-    "android-releases/kaoyan-vocab-aep-1.20-9.bin",
-    "android-releases/kaoyan-vocab-aep-1.20-10.bin",
-    "android-releases/kaoyan-vocab-aep-1.20-11.bin"
+    "android-releases/kaoyan-vocab-aep-1.21-1.bin",
+    "android-releases/kaoyan-vocab-aep-1.21-2.bin",
+    "android-releases/kaoyan-vocab-aep-1.21-3.bin",
+    "android-releases/kaoyan-vocab-aep-1.21-4.bin",
+    "android-releases/kaoyan-vocab-aep-1.21-5.bin",
+    "android-releases/kaoyan-vocab-aep-1.21-6.bin",
+    "android-releases/kaoyan-vocab-aep-1.21-7.bin",
+    "android-releases/kaoyan-vocab-aep-1.21-8.bin",
+    "android-releases/kaoyan-vocab-aep-1.21-9.bin",
+    "android-releases/kaoyan-vocab-aep-1.21-10.bin",
+    "android-releases/kaoyan-vocab-aep-1.21-11.bin"
   ],
-  "apkSize": 89425770,
-  "apkSha256": "850f0589a3bc31f479448ecba2e0a05e8d9676dd9c59a7cbdc1f04b0d9c2d407"
+  "apkSize": 89429867,
+  "apkSha256": "7b329e982b12b5a811f29a578b9de544e33b95e04ba8c54abb7498070a2230b5"
 }
