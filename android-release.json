@@ -1,26 +1,26 @@
 {
   "packageName": "com.kaoyan.vocabreview.study",
-  "versionCode": 20,
-  "versionName": "1.19",
+  "versionCode": 21,
+  "versionName": "1.20",
   "changes": [
-    "新建「中英对照复习」，完整保留上传 PDF 的十页版式、标色、图表和中英文内容。",
-    "新专区逐页支持离线美式英语朗读、慢速播放与放大。",
-    "新版移除旧「ARFD」和「航空可靠性」专区。"
+    "专区更名为 ARFD复习。",
+    "新增六个分类、三十条中英对照复习要点。每句英文都可离线美式点读，每条要点都能跳到原版页。",
+    "原版 PDF 可逐页查看、放大，也可打开逐句点读列表。"
   ],
-  "apkFileName": "kaoyan-vocab-1.19.apk",
+  "apkFileName": "kaoyan-vocab-1.20.apk",
   "apkParts": [
-    "android-releases/kaoyan-vocab-aep-1.19-1.bin",
-    "android-releases/kaoyan-vocab-aep-1.19-2.bin",
-    "android-releases/kaoyan-vocab-aep-1.19-3.bin",
-    "android-releases/kaoyan-vocab-aep-1.19-4.bin",
-    "android-releases/kaoyan-vocab-aep-1.19-5.bin",
-    "android-releases/kaoyan-vocab-aep-1.19-6.bin",
-    "android-releases/kaoyan-vocab-aep-1.19-7.bin",
-    "android-releases/kaoyan-vocab-aep-1.19-8.bin",
-    "android-releases/kaoyan-vocab-aep-1.19-9.bin",
-    "android-releases/kaoyan-vocab-aep-1.19-10.bin",
-    "android-releases/kaoyan-vocab-aep-1.19-11.bin"
+    "android-releases/kaoyan-vocab-aep-1.20-1.bin",
+    "android-releases/kaoyan-vocab-aep-1.20-2.bin",
+    "android-releases/kaoyan-vocab-aep-1.20-3.bin",
+    "android-releases/kaoyan-vocab-aep-1.20-4.bin",
+    "android-releases/kaoyan-vocab-aep-1.20-5.bin",
+    "android-releases/kaoyan-vocab-aep-1.20-6.bin",
+    "android-releases/kaoyan-vocab-aep-1.20-7.bin",
+    "android-releases/kaoyan-vocab-aep-1.20-8.bin",
+    "android-releases/kaoyan-vocab-aep-1.20-9.bin",
+    "android-releases/kaoyan-vocab-aep-1.20-10.bin",
+    "android-releases/kaoyan-vocab-aep-1.20-11.bin"
   ],
-  "apkSize": 89421668,
-  "apkSha256": "26fca1ea4adcf7b9155609adb963f51e6d8398a6d1a2c415a2db1b4516529dc0"
+  "apkSize": 89425770,
+  "apkSha256": "850f0589a3bc31f479448ecba2e0a05e8d9676dd9c59a7cbdc1f04b0d9c2d407"
 }
