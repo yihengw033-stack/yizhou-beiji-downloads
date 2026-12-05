@@ -1,0 +1,44 @@
+name: Publish Android download
+on:
+  push:
+    branches: [main]
+    paths: ['android-release.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and verify the signed APK
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import hashlib, json, pathlib, re, urllib.request
+          release = json.loads(pathlib.Path('android-release.json').read_text())
+          version = release['versionName']
+          assert re.fullmatch(r'[0-9]+\.[0-9]+', version)
+          filename = 'kaoyan-vocab-' + version + '.apk'
+          assert release['apkFileName'] == filename
+          site = 'https://kaoyan-vocab-c0eb34.yihengw033.chatgpt.site/'
+          digest = hashlib.sha256()
+          with open(filename, 'wb') as output:
+              for part in release['apkParts']:
+                  assert re.fullmatch(r'android-releases/[a-z0-9.-]+\.bin', part)
+                  with urllib.request.urlopen(site + part, timeout=120) as source:
+                      data = source.read(20 * 1024 * 1024 + 1)
+                  assert 0 < len(data) <= 20 * 1024 * 1024
+                  output.write(data)
+                  digest.update(data)
+          assert pathlib.Path(filename).stat().st_size == release['apkSize']
+          assert digest.hexdigest() == release['apkSha256']
+          PY
+      - name: Create GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(jq -r .versionName android-release.json)
+          filename=$(jq -r .apkFileName android-release.json)
+          gh release create "v$version" "$filename" --target "$GITHUB_SHA" --title "一周背记 $version" --notes "$(jq -r '.changes[]' android-release.json)"
