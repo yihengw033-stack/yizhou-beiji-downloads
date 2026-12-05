@@ -1,0 +1,24 @@
+{
+  "packageName": "com.kaoyan.vocabreview.study",
+  "versionCode": 18,
+  "versionName": "1.17",
+  "changes": [
+    "新增独立的 ARFD 考前复习专区，9 个考点对照 PDF 与 PPT 页码。",
+    "英文讲解、练习和参考答案支持美式朗读及可折叠的中文翻译。",
+    "闭卷自测可以保存英文答案，并单独记录各考点的掌握情况。"
+  ],
+  "apkFileName": "kaoyan-vocab-1.17.apk",
+  "apkParts": [
+    "android-releases/kaoyan-vocab-aep-1.17-1.bin",
+    "android-releases/kaoyan-vocab-aep-1.17-2.bin",
+    "android-releases/kaoyan-vocab-aep-1.17-3.bin",
+    "android-releases/kaoyan-vocab-aep-1.17-4.bin",
+    "android-releases/kaoyan-vocab-aep-1.17-5.bin",
+    "android-releases/kaoyan-vocab-aep-1.17-6.bin",
+    "android-releases/kaoyan-vocab-aep-1.17-7.bin",
+    "android-releases/kaoyan-vocab-aep-1.17-8.bin",
+    "android-releases/kaoyan-vocab-aep-1.17-9.bin"
+  ],
+  "apkSize": 70869988,
+  "apkSha256": "8d3f2ca3d63582e1bbc9bdcb636fb286bf430aa15f30b5b2836350c9c6e58494"
+}
