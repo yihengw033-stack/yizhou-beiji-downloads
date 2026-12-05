@@ -1,26 +1,26 @@
 {
   "packageName": "com.kaoyan.vocabreview.study",
-  "versionCode": 19,
-  "versionName": "1.18",
+  "versionCode": 20,
+  "versionName": "1.19",
   "changes": [
-    "内置美式英语离线语音引擎，覆盖各分区的英文单词、短语、讲解、题目和答案。",
-    "新增整页朗读、选中英文朗读和慢速朗读。AEP 课件可朗读原页提取文字，视频支持朗读当前英文字幕。",
-    "保留原有 2,049 条录音与切词自动播放。"
+    "新建「中英对照复习」，完整保留上传 PDF 的十页版式、标色、图表和中英文内容。",
+    "新专区逐页支持离线美式英语朗读、慢速播放与放大。",
+    "新版移除旧「ARFD」和「航空可靠性」专区。"
   ],
-  "apkFileName": "kaoyan-vocab-1.18.apk",
+  "apkFileName": "kaoyan-vocab-1.19.apk",
   "apkParts": [
-    "android-releases/kaoyan-vocab-aep-1.18-1.bin",
-    "android-releases/kaoyan-vocab-aep-1.18-2.bin",
-    "android-releases/kaoyan-vocab-aep-1.18-3.bin",
-    "android-releases/kaoyan-vocab-aep-1.18-4.bin",
-    "android-releases/kaoyan-vocab-aep-1.18-5.bin",
-    "android-releases/kaoyan-vocab-aep-1.18-6.bin",
-    "android-releases/kaoyan-vocab-aep-1.18-7.bin",
-    "android-releases/kaoyan-vocab-aep-1.18-8.bin",
-    "android-releases/kaoyan-vocab-aep-1.18-9.bin",
-    "android-releases/kaoyan-vocab-aep-1.18-10.bin",
-    "android-releases/kaoyan-vocab-aep-1.18-11.bin"
+    "android-releases/kaoyan-vocab-aep-1.19-1.bin",
+    "android-releases/kaoyan-vocab-aep-1.19-2.bin",
+    "android-releases/kaoyan-vocab-aep-1.19-3.bin",
+    "android-releases/kaoyan-vocab-aep-1.19-4.bin",
+    "android-releases/kaoyan-vocab-aep-1.19-5.bin",
+    "android-releases/kaoyan-vocab-aep-1.19-6.bin",
+    "android-releases/kaoyan-vocab-aep-1.19-7.bin",
+    "android-releases/kaoyan-vocab-aep-1.19-8.bin",
+    "android-releases/kaoyan-vocab-aep-1.19-9.bin",
+    "android-releases/kaoyan-vocab-aep-1.19-10.bin",
+    "android-releases/kaoyan-vocab-aep-1.19-11.bin"
   ],
-  "apkSize": 85533671,
-  "apkSha256": "0937e4ec515996cfe1908638c22854fe2bf92d6f3d555334f227a3fc1ee09530"
+  "apkSize": 89421668,
+  "apkSha256": "26fca1ea4adcf7b9155609adb963f51e6d8398a6d1a2c415a2db1b4516529dc0"
 }
