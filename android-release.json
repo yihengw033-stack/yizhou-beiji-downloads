@@ -1,25 +1,27 @@
 {
   "packageName": "com.kaoyan.vocabreview.study",
-  "versionCode": 24,
-  "versionName": "1.23",
+  "versionCode": 25,
+  "versionName": "1.24",
   "changes": [
-    "ARFD复习可以调节美式语音速度，提供 0.6×、0.75×、0.9×、1×、1.1×、1.2× 六档。",
-    "单句、整段和原版 PDF 朗读共用设置，自动记住上次选择。"
+    "ARFD复习换用更自然的离线美式语音，重新生成单句、整段和原版 PDF 音频。",
+    "专业缩写按字母读出，播放支持原有六档语速和保持音高。"
   ],
-  "apkFileName": "kaoyan-vocab-1.23.apk",
+  "apkFileName": "kaoyan-vocab-1.24.apk",
   "apkParts": [
-    "android-releases/kaoyan-vocab-aep-1.23-1.bin",
-    "android-releases/kaoyan-vocab-aep-1.23-2.bin",
-    "android-releases/kaoyan-vocab-aep-1.23-3.bin",
-    "android-releases/kaoyan-vocab-aep-1.23-4.bin",
-    "android-releases/kaoyan-vocab-aep-1.23-5.bin",
-    "android-releases/kaoyan-vocab-aep-1.23-6.bin",
-    "android-releases/kaoyan-vocab-aep-1.23-7.bin",
-    "android-releases/kaoyan-vocab-aep-1.23-8.bin",
-    "android-releases/kaoyan-vocab-aep-1.23-9.bin",
-    "android-releases/kaoyan-vocab-aep-1.23-10.bin",
-    "android-releases/kaoyan-vocab-aep-1.23-11.bin"
+    "android-releases/kaoyan-vocab-aep-1.24-1.bin",
+    "android-releases/kaoyan-vocab-aep-1.24-2.bin",
+    "android-releases/kaoyan-vocab-aep-1.24-3.bin",
+    "android-releases/kaoyan-vocab-aep-1.24-4.bin",
+    "android-releases/kaoyan-vocab-aep-1.24-5.bin",
+    "android-releases/kaoyan-vocab-aep-1.24-6.bin",
+    "android-releases/kaoyan-vocab-aep-1.24-7.bin",
+    "android-releases/kaoyan-vocab-aep-1.24-8.bin",
+    "android-releases/kaoyan-vocab-aep-1.24-9.bin",
+    "android-releases/kaoyan-vocab-aep-1.24-10.bin",
+    "android-releases/kaoyan-vocab-aep-1.24-11.bin",
+    "android-releases/kaoyan-vocab-aep-1.24-12.bin",
+    "android-releases/kaoyan-vocab-aep-1.24-13.bin"
   ],
-  "apkSize": 89627334,
-  "apkSha256": "71a27169906967a2ea60223d4de2c37efc75ce132a79824456ba8b94e60887ee"
+  "apkSize": 104871971,
+  "apkSha256": "9bd3c6b8668e9d0634b3aeb3a92917491738ee32ad4f484da1e3d3af09a66b34"
 }
