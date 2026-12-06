@@ -1,28 +1,28 @@
 {
   "packageName": "com.kaoyan.vocabreview.study",
-  "versionCode": 26,
-  "versionName": "1.25",
+  "versionCode": 27,
+  "versionName": "1.26",
   "changes": [
-    "ARFD复习新增中文直译版。中文直接沿用原 PDF，英文按照中文信息顺序直译。",
-    "10 页共 87 段中文，直译英文支持离线美式逐句点读、整段朗读与六档语速。"
+    "ARFD复习新增「冗余速背」，收录硬件冗余、NVP 和 RB 的中英考试答法及易错点。",
+    "新增英文支持离线美式逐句点读和语速调节，中文对照可隐藏。"
   ],
-  "apkFileName": "kaoyan-vocab-1.25.apk",
+  "apkFileName": "kaoyan-vocab-1.26.apk",
   "apkParts": [
-    "android-releases/kaoyan-vocab-aep-1.25-1.bin",
-    "android-releases/kaoyan-vocab-aep-1.25-2.bin",
-    "android-releases/kaoyan-vocab-aep-1.25-3.bin",
-    "android-releases/kaoyan-vocab-aep-1.25-4.bin",
-    "android-releases/kaoyan-vocab-aep-1.25-5.bin",
-    "android-releases/kaoyan-vocab-aep-1.25-6.bin",
-    "android-releases/kaoyan-vocab-aep-1.25-7.bin",
-    "android-releases/kaoyan-vocab-aep-1.25-8.bin",
-    "android-releases/kaoyan-vocab-aep-1.25-9.bin",
-    "android-releases/kaoyan-vocab-aep-1.25-10.bin",
-    "android-releases/kaoyan-vocab-aep-1.25-11.bin",
-    "android-releases/kaoyan-vocab-aep-1.25-12.bin",
-    "android-releases/kaoyan-vocab-aep-1.25-13.bin",
-    "android-releases/kaoyan-vocab-aep-1.25-14.bin"
+    "android-releases/kaoyan-vocab-aep-1.26-1.bin",
+    "android-releases/kaoyan-vocab-aep-1.26-2.bin",
+    "android-releases/kaoyan-vocab-aep-1.26-3.bin",
+    "android-releases/kaoyan-vocab-aep-1.26-4.bin",
+    "android-releases/kaoyan-vocab-aep-1.26-5.bin",
+    "android-releases/kaoyan-vocab-aep-1.26-6.bin",
+    "android-releases/kaoyan-vocab-aep-1.26-7.bin",
+    "android-releases/kaoyan-vocab-aep-1.26-8.bin",
+    "android-releases/kaoyan-vocab-aep-1.26-9.bin",
+    "android-releases/kaoyan-vocab-aep-1.26-10.bin",
+    "android-releases/kaoyan-vocab-aep-1.26-11.bin",
+    "android-releases/kaoyan-vocab-aep-1.26-12.bin",
+    "android-releases/kaoyan-vocab-aep-1.26-13.bin",
+    "android-releases/kaoyan-vocab-aep-1.26-14.bin"
   ],
-  "apkSize": 114663790,
-  "apkSha256": "5b900583d101f3893cb3e27710d36573beb01453a6dc5b50d55a2c50bc6bd7e1"
+  "apkSize": 114967806,
+  "apkSha256": "13ffb824d13b2c917fb9cca5d5af21cfbf0fc46d8cc37895c5088fafba47a8d0"
 }
