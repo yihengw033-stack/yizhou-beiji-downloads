@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "issues": [
+    {
+      "id": "20261221",
+      "file": "issue-20261221.json",
+      "bytes": 1440,
+      "sha256": "2684db87ab9d0bb33dc15df059e3c5cdace6d5bdd85478d5ae299c5bc508dd28"
+    }
+  ],
+  "apk": {
+    "versionCode": 5,
+    "versionName": "1.3.0"
+  }
+}
