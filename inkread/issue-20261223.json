@@ -1,0 +1,863 @@
+{
+ "format": 1,
+ "id": "20261223",
+ "articles": [
+  {
+   "id": "wing-01",
+   "art": "wing",
+   "title": "Why a Small Wing Tip Matters",
+   "zh": "小小的翼尖，为什么值得关注",
+   "topic": "航空技术",
+   "source": "NASA · Winglets",
+   "date": "2015-01-05",
+   "url": "https://www.nasa.gov/image-article/nasa-contribution-winglets/",
+   "lines": [
+    {
+     "en": "Look out of a plane window and you may see a small wing at the tip of a larger one.",
+     "zh": "从飞机舷窗望出去，你也许会发现，大机翼末端还有一片小翼。",
+     "note": "祈使句接 and，表达条件和结果。one 指代 wing，避免重复。"
+    },
+    {
+     "en": "It looks like a simple detail, yet it can change the cost of a flight.",
+     "zh": "它看似只是个小细节，却能影响一次航班的成本。",
+     "note": "yet 引出重点。前半句讲外观，后半句转向实际影响。"
+    },
+    {
+     "en": "To understand why, consider how air moves around a wing.",
+     "zh": "要理解其中的原因，先看看气流怎样绕过机翼。",
+     "note": "句首不定式表目的。how 引导宾语从句，用陈述语序。"
+    },
+    {
+     "en": "Air pressure below the wing is higher than the pressure above it.",
+     "zh": "机翼下方的气压高于上方。",
+     "note": "than 后面比较的仍是 pressure，it 指 wing。"
+    },
+    {
+     "en": "Near the tip, air can move from one side to the other and form a spinning flow.",
+     "zh": "在翼尖附近，空气能从一侧绕向另一侧，形成旋转的气流。",
+     "note": "move 和 form 共用 can。读长句时，先找到这两个并列动作。"
+    },
+    {
+     "en": "That flow creates drag, which means the engines need more fuel.",
+     "zh": "这股气流会产生阻力，意味着发动机要消耗更多燃料。",
+     "note": "which 指前面整件事。因果链是气流、阻力、油耗。"
+    },
+    {
+     "en": "A winglet can weaken this flow and reduce the drag.",
+     "zh": "翼尖小翼可以减弱这股气流，从而减小阻力。",
+     "note": "weaken 对应 make less powerful，reduce 对应 cut。"
+    },
+    {
+     "en": "Even a small saving on each flight can add up when a plane flies every day.",
+     "zh": "飞机每天执飞，单次飞行节省的一点燃料也会积少成多。",
+     "note": "add up 在这里指逐渐累积。when 引出这种累积发生的条件。"
+    },
+    {
+     "en": "The real value of the design becomes clear only when we look beyond a single trip.",
+     "zh": "只有把目光放到单次行程之外，才能看清这种设计的实际价值。",
+     "note": "only when 限定条件。结尾将技术细节与长期经济效益联系起来。"
+    }
+   ],
+   "quiz": [
+    {
+     "stem": "Why does the writer mention a window?",
+     "options": [
+      "To describe the price of a ticket",
+      "To introduce a visible design feature",
+      "To explain cabin pressure",
+      "To compare two airlines"
+     ],
+     "key": 1,
+     "evidence": 1,
+     "why": "作者从乘客看得见的翼尖切入，用可观察的细节引出技术问题。"
+    },
+    {
+     "stem": "What does a winglet help to do?",
+     "options": [
+      "Remove the main wing",
+      "Increase air pressure everywhere",
+      "Make the spinning flow weaker",
+      "Stop the engines"
+     ],
+     "key": 2,
+     "evidence": 7,
+     "why": "make … weaker 是 weaken 的同义改写。文章只说减弱，没有说完全消除。"
+    },
+    {
+     "stem": "What does “add up” mean here?",
+     "options": [
+      "Accumulate over time",
+      "Make a flight longer",
+      "Cause confusion",
+      "Disappear quickly"
+     ],
+     "key": 0,
+     "evidence": 8,
+     "why": "each flight 与 every day 共同指向长期累积，留意时间尺度的变化。"
+    }
+   ]
+  },
+  {
+   "id": "mars-01",
+   "art": "stars",
+   "title": "A Blue Sunset on Mars",
+   "zh": "火星的日落为什么泛蓝",
+   "topic": "科学观察",
+   "source": "NASA Science · Sunset in Mars’ Gale Crater",
+   "date": "2015-05-09",
+   "url": "https://science.nasa.gov/resource/sunset-in-mars-gale-crater/",
+   "lines": [
+    {
+     "en": "If you could watch a sunset on Mars, what color would you expect to see?",
+     "zh": "如果你能在火星看日落，会期待看到什么颜色？",
+     "note": "could 和 would 组成假设。问题把读者的预期和下文的观察联系起来。"
+    },
+    {
+     "en": "The name Red Planet may lead you to expect a red sky.",
+     "zh": "“红色星球”这个称呼可能让你以为天空也会是红色的。",
+     "note": "lead somebody to do 表示使某人产生某种想法或做出某种行动。"
+    },
+    {
+     "en": "Yet a picture from the Curiosity rover shows a blue area close to the sun.",
+     "zh": "但好奇号火星车传回的照片显示，太阳附近有一片蓝色区域。",
+     "note": "Yet 反转预期。close to the sun 限定范围，不能把局部扩大到整片天空。"
+    },
+    {
+     "en": "The key to this surprising sight is dust in the air.",
+     "zh": "理解这一奇特景象的关键是大气中的尘埃。",
+     "note": "主干是 The key is dust。这里的 to 是介词。"
+    },
+    {
+     "en": "Fine particles allow blue light to pass through the air more easily than red light.",
+     "zh": "细小的颗粒使蓝光比红光更容易穿过大气。",
+     "note": "allow A to do 是使动结构，比较的是两种光穿过大气的难易程度。"
+    },
+    {
+     "en": "As a result, blue light stays closer to the direction of the sun while other colors spread across the sky.",
+     "zh": "因此，蓝光更多地集中在太阳所在的方向，其他颜色的光则向天空各处散开。",
+     "note": "as a result 承接原因，while 在这里表示对比。"
+    },
+    {
+     "en": "The picture does not mean that the whole sky turns blue.",
+     "zh": "这张照片并不意味着整片天空都变蓝了。",
+     "note": "whole 是判断选项是否扩大范围的关键词。"
+    },
+    {
+     "en": "It shows why the place where we look matters as much as the color we see.",
+     "zh": "它说明了为什么观察的位置跟看到的颜色同样重要。",
+     "note": "where we look 修饰 place，we see 修饰 color。抽出主干 the place matters。"
+    }
+   ],
+   "quiz": [
+    {
+     "stem": "What expectation does the opening create?",
+     "options": [
+      "The sky may be red",
+      "Mars has no dust",
+      "The sun is very distant",
+      "The rover has stopped"
+     ],
+     "key": 0,
+     "evidence": 2,
+     "why": "Red Planet 让人预期看到红色的天空，下一句却用 Yet 引出观察。"
+    },
+    {
+     "stem": "What explains the blue area?",
+     "options": [
+      "A change in the sun",
+      "A fault in the camera",
+      "An ocean below the rover",
+      "The effect of fine dust on light"
+     ],
+     "key": 3,
+     "evidence": 5,
+     "why": "第 4 句给出关键词 dust，第 5 句解释颗粒如何影响不同颜色的光。"
+    },
+    {
+     "stem": "Which statement is supported?",
+     "options": [
+      "All of Mars looks blue",
+      "The blue color is concentrated near the sun",
+      "The sky has no other colors",
+      "The picture was taken on Earth"
+     ],
+     "key": 1,
+     "evidence": 6,
+     "why": "closer to the direction of the sun 与 concentrated near the sun 对应。其余选项过度概括或无依据。"
+    }
+   ]
+  }
+ ],
+ "lex": {
+  "a": [
+   "一、一个",
+   "不定冠词，首次提到一个可数事物",
+   "one / a certain"
+  ],
+  "above": [
+   "在……上方",
+   "与 below 对照，above the wing",
+   "higher than / over"
+  ],
+  "across": [
+   "遍及，横穿",
+   "across the sky 横跨天空",
+   "throughout"
+  ],
+  "add": [
+   "增加，累积",
+   "add up 合起来，逐渐积累",
+   "accumulate"
+  ],
+  "air": [
+   "空气，气流",
+   "不可数名词，air pressure 气压",
+   "the surrounding atmosphere"
+  ],
+  "allow": [
+   "使得，允许",
+   "allow A to do 使 A 得以做某事",
+   "enable"
+  ],
+  "and": [
+   "和，接着",
+   "连接并列成分，也可连接条件和结果",
+   "as well as / then"
+  ],
+  "area": [
+   "区域",
+   "an area close to … 靠近某物的区域",
+   "region"
+  ],
+  "around": [
+   "环绕",
+   "move around 从周围绕过",
+   "round"
+  ],
+  "as": [
+   "像……一样，作为",
+   "as a result 表结果，as much as 用于比较",
+   "as a result ≈ therefore"
+  ],
+  "at": [
+   "在某处",
+   "at the tip of 位于……的尖端",
+   "at the end of"
+  ],
+  "becomes": [
+   "变得",
+   "become 的第三人称单数，后接形容词",
+   "gets / grows"
+  ],
+  "below": [
+   "在……下方",
+   "below the wing 在机翼之下",
+   "beneath"
+  ],
+  "beyond": [
+   "超出，在更远处",
+   "look beyond 把目光投向更远处",
+   "past"
+  ],
+  "blue": [
+   "蓝色，蓝色的",
+   "颜色词，可作名词或形容词",
+   "blue in color"
+  ],
+  "can": [
+   "能够，可能",
+   "情态动词，后接动词原形",
+   "be able to"
+  ],
+  "change": [
+   "改变",
+   "change the cost 改变成本",
+   "alter / affect"
+  ],
+  "clear": [
+   "清楚的，明显的",
+   "become clear 变得明白",
+   "obvious / apparent"
+  ],
+  "close": [
+   "接近，靠近",
+   "作形容词或副词时与 to 连用",
+   "near"
+  ],
+  "closer": [
+   "更靠近",
+   "close 去 e 加 er 构成比较级",
+   "nearer"
+  ],
+  "color": [
+   "颜色，色彩",
+   "color 为单数，colors 为复数",
+   "hue / shade"
+  ],
+  "colors": [
+   "颜色，色彩",
+   "color 为单数，colors 为复数",
+   "hue / shade"
+  ],
+  "consider": [
+   "思考，考虑",
+   "consider how 后接陈述语序",
+   "think about / examine"
+  ],
+  "cost": [
+   "代价，成本",
+   "the cost of … 的成本",
+   "expense"
+  ],
+  "could": [
+   "能够，假如能",
+   "can 的过去式，也表示假设",
+   "were able to"
+  ],
+  "creates": [
+   "产生",
+   "create 加 s，名词 creation",
+   "produces / generates"
+  ],
+  "curiosity": [
+   "好奇号，亦指好奇心",
+   "curious 的名词形式，本文为火星车专名",
+   "Curiosity rover / desire to know"
+  ],
+  "day": [
+   "一天",
+   "every day 每天，注意 everyday 是形容词",
+   "each day"
+  ],
+  "design": [
+   "设计，设计方案",
+   "design 既可作名词也可作动词",
+   "plan / engineering solution"
+  ],
+  "detail": [
+   "细节",
+   "a simple detail 一个小细节",
+   "small feature"
+  ],
+  "direction": [
+   "方向",
+   "direct 加名词后缀 ion",
+   "course / orientation"
+  ],
+  "does": [
+   "构成一般现在时疑问或否定",
+   "do 的第三人称单数，后接动词原形",
+   "does not 可缩写为 doesn’t"
+  ],
+  "drag": [
+   "飞行阻力",
+   "在航空语境中作名词，reduce drag",
+   "air resistance"
+  ],
+  "dust": [
+   "尘埃",
+   "不可数名词，dusty 为形容词",
+   "fine particles"
+  ],
+  "each": [
+   "每一个",
+   "后接单数，强调逐个计算",
+   "every single"
+  ],
+  "easily": [
+   "容易地",
+   "easy 变 y 为 i 加 ly",
+   "with little difficulty"
+  ],
+  "engines": [
+   "发动机",
+   "engine 的复数，指飞机动力装置",
+   "aircraft power units"
+  ],
+  "even": [
+   "甚至，即使",
+   "用于强调意料之外的程度",
+   "even a small … ≈ as little as …"
+  ],
+  "every": [
+   "每个，每一",
+   "every day 表有规律的重复",
+   "each"
+  ],
+  "expect": [
+   "预期，期待",
+   "expect to do 预计会做",
+   "anticipate"
+  ],
+  "fine": [
+   "细小的，微细的",
+   "fine particles 细颗粒，结合名词辨义",
+   "tiny"
+  ],
+  "flies": [
+   "飞行",
+   "fly 变 y 为 ies，第三人称单数",
+   "travels by air"
+  ],
+  "flight": [
+   "飞行，航班",
+   "fly 的相关名词，on each flight",
+   "journey by air"
+  ],
+  "flow": [
+   "流动，气流",
+   "名动同形，airflow 也指气流",
+   "current"
+  ],
+  "form": [
+   "形成，构成",
+   "作动词，名词 formation",
+   "produce / create"
+  ],
+  "from": [
+   "从，来自",
+   "from A to B 表起点与终点",
+   "starting at"
+  ],
+  "fuel": [
+   "燃料",
+   "不可数名词，save fuel 节约燃料",
+   "energy source"
+  ],
+  "higher": [
+   "较高的",
+   "high 加 er，后常接 than",
+   "greater"
+  ],
+  "how": [
+   "怎样，如何",
+   "引导方式或过程的从句",
+   "in what way"
+  ],
+  "if": [
+   "如果",
+   "引导条件或假设",
+   "suppose that"
+  ],
+  "in": [
+   "在……里面",
+   "in the air 在空气中",
+   "within"
+  ],
+  "is": [
+   "是，处于",
+   "be 的单数现在时，连接主语和表语",
+   "be 动词单数形式"
+  ],
+  "it": [
+   "它，这件事",
+   "指代前文单数事物，先找先行词",
+   "the thing just mentioned"
+  ],
+  "key": [
+   "关键，线索",
+   "the key to 后接名词或动名词",
+   "clue / explanation"
+  ],
+  "larger": [
+   "更大的",
+   "large 去 e 加 er",
+   "bigger"
+  ],
+  "lead": [
+   "引导，促使",
+   "lead somebody to do 使人去做",
+   "cause / prompt"
+  ],
+  "light": [
+   "光，光线",
+   "此处为不可数名词，区别形容词“轻的”",
+   "rays of light"
+  ],
+  "like": [
+   "像，类似",
+   "look like 看起来像",
+   "similar to"
+  ],
+  "look": [
+   "看，观察",
+   "look out of 朝外看，look beyond 超越眼前",
+   "observe"
+  ],
+  "looks": [
+   "看起来",
+   "look 加 s，looks like 后接名词",
+   "appears to be"
+  ],
+  "mars": [
+   "火星",
+   "行星专名，形容词 Martian",
+   "the Red Planet"
+  ],
+  "matters": [
+   "有影响，很重要",
+   "matter 加 s，此处为动词",
+   "is important / makes a difference"
+  ],
+  "may": [
+   "可能",
+   "情态动词，表示可能性而非确定",
+   "might"
+  ],
+  "mean": [
+   "意味着",
+   "mean 加 s 为 means，后可接 that 从句",
+   "imply / indicate"
+  ],
+  "means": [
+   "意味着",
+   "mean 加 s 为 means，后可接 that 从句",
+   "imply / indicate"
+  ],
+  "more": [
+   "更多，更加",
+   "more easily 为副词比较级",
+   "to a greater extent"
+  ],
+  "move": [
+   "移动，流动",
+   "move 的第三人称单数为 moves，名词 movement",
+   "travel / flow"
+  ],
+  "moves": [
+   "移动，流动",
+   "move 的第三人称单数为 moves，名词 movement",
+   "travel / flow"
+  ],
+  "much": [
+   "很大程度地",
+   "as much as 表同等程度",
+   "to the same degree"
+  ],
+  "name": [
+   "名字，称呼",
+   "the name 后接具体名称",
+   "label"
+  ],
+  "near": [
+   "在……附近",
+   "near the tip 接近尖端",
+   "close to"
+  ],
+  "need": [
+   "需要",
+   "need 后可直接接名词",
+   "require"
+  ],
+  "not": [
+   "不，没有",
+   "与助动词组成否定，注意否定范围",
+   "does not ≈ doesn’t"
+  ],
+  "of": [
+   "……的",
+   "连接两个名词，表达所属、部分或内容",
+   "the tip of a wing ≈ a wing tip"
+  ],
+  "on": [
+   "在……上，在……时",
+   "on Mars 在火星上，on a flight 在航班上",
+   "on each flight ≈ during each flight"
+  ],
+  "one": [
+   "一个，前述同类事物",
+   "替代可数名词单数，one … the other 表两者",
+   "the one mentioned"
+  ],
+  "only": [
+   "只有，仅仅",
+   "only when 强调必要条件",
+   "solely / just"
+  ],
+  "other": [
+   "另一个，其他的",
+   "the other 表两者中的另一个",
+   "remaining / different"
+  ],
+  "out": [
+   "向外",
+   "look out of 从……向外看",
+   "outward"
+  ],
+  "particles": [
+   "微粒",
+   "particle 的复数，part 提示部分、碎粒",
+   "tiny bits"
+  ],
+  "pass": [
+   "穿过",
+   "pass through 穿行于",
+   "travel through"
+  ],
+  "picture": [
+   "图片，照片",
+   "a picture from 来自……的照片",
+   "image / photograph"
+  ],
+  "place": [
+   "地点，位置",
+   "place 后的 where 引导定语从句",
+   "location"
+  ],
+  "plane": [
+   "飞机",
+   "airplane 的常用简称",
+   "aircraft"
+  ],
+  "planet": [
+   "行星",
+   "Red Planet 是火星的别称",
+   "a world orbiting a star"
+  ],
+  "pressure": [
+   "压力，气压",
+   "press 与压力相关，pressure 为名词",
+   "force per unit area"
+  ],
+  "real": [
+   "实际的，真正的",
+   "real value 实际价值",
+   "actual / true"
+  ],
+  "red": [
+   "红色的",
+   "Red Planet 红色星球",
+   "red in color"
+  ],
+  "reduce": [
+   "降低，减少",
+   "名词 reduction，reduce drag 减小阻力",
+   "decrease / cut"
+  ],
+  "result": [
+   "结果",
+   "as a result 因此",
+   "outcome / consequence"
+  ],
+  "rover": [
+   "探测车",
+   "rove 漫游，加 r 表执行者或设备",
+   "mobile exploration vehicle"
+  ],
+  "saving": [
+   "节省的量",
+   "save 去 e 加 ing，此处用作名词",
+   "reduction in use"
+  ],
+  "see": [
+   "看见",
+   "see 后接名词，也可引导感知动作",
+   "notice / observe"
+  ],
+  "shows": [
+   "显示，表明",
+   "show 的第三人称单数",
+   "reveals / indicates"
+  ],
+  "side": [
+   "一侧，面",
+   "from one side to the other 从一边到另一边",
+   "surface / flank"
+  ],
+  "sight": [
+   "景象",
+   "a surprising sight 出人意料的景象",
+   "scene / view"
+  ],
+  "simple": [
+   "简单的",
+   "副词 simply，名词 simplicity",
+   "straightforward"
+  ],
+  "single": [
+   "单个的",
+   "a single trip 强调只看一次",
+   "just one"
+  ],
+  "sky": [
+   "天空",
+   "across the sky 遍及天空",
+   "the space above us"
+  ],
+  "small": [
+   "小的，少量的",
+   "形容数量或尺寸",
+   "little / minor"
+  ],
+  "spinning": [
+   "旋转的",
+   "spin 双写 n 加 ing，作前置修饰语",
+   "rotating"
+  ],
+  "spread": [
+   "扩散，铺开",
+   "spread across 向各处扩散",
+   "disperse"
+  ],
+  "stays": [
+   "保持，停留",
+   "stay 加 s，后接形容词或副词",
+   "remains"
+  ],
+  "sun": [
+   "太阳",
+   "the sun 指太阳",
+   "our star"
+  ],
+  "sunset": [
+   "日落",
+   "sun 太阳加 set 落下",
+   "sundown"
+  ],
+  "surprising": [
+   "令人惊讶的",
+   "surprise 去 e 加 ing，修饰事物",
+   "unexpected"
+  ],
+  "than": [
+   "比",
+   "接在比较级后面引出比较对象",
+   "compared with"
+  ],
+  "that": [
+   "那，或引导从句",
+   "that flow 指前文气流，mean that 引出内容",
+   "that flow ≈ the flow mentioned"
+  ],
+  "the": [
+   "这个，该",
+   "定冠词，标记听者能辨认的对象",
+   "the particular … in question"
+  ],
+  "this": [
+   "这个，这一",
+   "指代较近或刚提到的事物",
+   "the current / the one just mentioned"
+  ],
+  "through": [
+   "穿过",
+   "强调从内部穿过",
+   "from one side to the other"
+  ],
+  "tip": [
+   "尖端，末端",
+   "wing tip 翼尖",
+   "outer end"
+  ],
+  "to": [
+   "到，或接动词原形",
+   "既可作介词，也可标记不定式",
+   "表目的时可改为 in order to"
+  ],
+  "trip": [
+   "行程",
+   "a single trip 单次旅程",
+   "journey"
+  ],
+  "turns": [
+   "变成",
+   "turn 的第三人称单数，接颜色等形容词",
+   "becomes"
+  ],
+  "understand": [
+   "理解",
+   "understand why 理解原因",
+   "grasp / see"
+  ],
+  "up": [
+   "向上，合计",
+   "与 add 组成短语，指逐渐积累",
+   "add up ≈ accumulate"
+  ],
+  "value": [
+   "价值",
+   "the value of … 的价值",
+   "worth / benefit"
+  ],
+  "watch": [
+   "观看",
+   "强调持续观察过程",
+   "observe"
+  ],
+  "we": [
+   "我们",
+   "第一人称复数主格",
+   "the writer and the readers"
+  ],
+  "weaken": [
+   "减弱",
+   "weak 加 en 构成动词",
+   "make weaker / reduce"
+  ],
+  "what": [
+   "什么，哪种",
+   "what color 询问颜色",
+   "which"
+  ],
+  "when": [
+   "当……时",
+   "引出时间或条件",
+   "at the time that"
+  ],
+  "where": [
+   "……的地方",
+   "跟在 place 后，修饰地点",
+   "in which"
+  ],
+  "which": [
+   "这，它，哪一个",
+   "逗号后可指代前面整件事",
+   "which means ≈ and this means"
+  ],
+  "while": [
+   "而，与此同时",
+   "并列两个对照的事实",
+   "whereas"
+  ],
+  "whole": [
+   "整个的",
+   "the whole sky 整片天空",
+   "entire"
+  ],
+  "why": [
+   "为什么",
+   "引导原因问题或从句",
+   "for what reason"
+  ],
+  "window": [
+   "窗，舷窗",
+   "plane window 飞机舷窗",
+   "aircraft window"
+  ],
+  "wing": [
+   "机翼",
+   "wing tip 翼尖",
+   "lifting surface"
+  ],
+  "winglet": [
+   "翼尖小翼",
+   "wing 加表示小的后缀 let",
+   "small wing tip device"
+  ],
+  "would": [
+   "将会，可能会",
+   "配合 if 表示假设的结果",
+   "would expect ≈ might anticipate"
+  ],
+  "yet": [
+   "然而，可是",
+   "转折连词，提示重心变化",
+   "however / but"
+  ],
+  "you": [
+   "你，你们",
+   "第二人称，这里直接称呼读者",
+   "the reader"
+  ]
+ }
+}
