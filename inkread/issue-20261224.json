@@ -1,0 +1,528 @@
+{
+ "format": 1,
+ "id": "20261224",
+ "articles": [
+  {
+   "id": "paper-01",
+   "art": "idea",
+   "title": "What Does an Exam Measure?",
+   "zh": "考试究竟在衡量什么",
+   "topic": "教育与社会",
+   "source": "The Guardian · Education",
+   "date": "2025-08-20",
+   "url": "https://www.theguardian.com/education/2025/aug/20/students-keyboards-exams-better-scores-research",
+   "lines": [
+    {
+     "en": "Imagine two students with the same idea and the same time to explain it.",
+     "zh": "设想两名学生有相同的想法，也有同样多的时间来解释它。",
+     "note": "with 后是两个并列名词短语。作者先把想法和时间设成相同，以便比较其他条件。"
+    },
+    {
+     "en": "One student writes by hand while the other uses a keyboard.",
+     "zh": "一名学生用手写，另一名用键盘打字。",
+     "note": "one … the other 把两个人分开，while 提示对照。"
+    },
+    {
+     "en": "The second student may have more time to check a weak argument.",
+     "zh": "第二名学生或许有更多时间检查一处薄弱的论证。",
+     "note": "may 只表示一种可能，不能推成每位学生都如此。"
+    },
+    {
+     "en": "Would a higher score mean a better idea or simply a better chance to improve it?",
+     "zh": "分数更高，是因为构思更好，还是因为有更多机会去完善它？",
+     "note": "注意 or 两边都是名词短语。第二个 it 回指 idea。"
+    },
+    {
+     "en": "The answer depends on what the exam is meant to measure.",
+     "zh": "答案取决于考试的测量目标。",
+     "note": "what 引出 depends on 的宾语，meant to 指原本打算达到的目的。"
+    },
+    {
+     "en": "If the goal is clear thinking, the speed of a pen should matter less than the quality of a reason.",
+     "zh": "如果目的是考查思路是否清楚，落笔的速度就不该比理由的质量更重要。",
+     "note": "先找主语 the speed of a pen，再读 matter less than。should 表达作者的判断。"
+    },
+    {
+     "en": "Yet a keyboard can create a new barrier for a student with little practice.",
+     "zh": "然而，对平时很少练习打字的学生，键盘也可能带来新的障碍。",
+     "note": "Yet 引出反面因素。with little practice 修饰 student。"
+    },
+    {
+     "en": "Before a school changes the tool, it should ask who has had the chance to learn to use it.",
+     "zh": "学校更换工具之前，应先问问哪些人有机会学过它的用法。",
+     "note": "第一个 it 指 school，第二个指 tool。has had 是现在完成时。"
+    },
+    {
+     "en": "A fair test begins with a clear goal and a real chance for every student to prepare.",
+     "zh": "公平的测试始于明确的目标，也始于每个学生都真正有机会准备。",
+     "note": "总结句给出两个判断依据，做主旨题要同时覆盖两点。"
+    }
+   ],
+   "quiz": [
+    {
+     "stem": "Why are two students introduced?",
+     "options": [
+      "To list different courses",
+      "To show how a tool may affect performance",
+      "To compare two schools",
+      "To praise a fast writer"
+     ],
+     "key": 1,
+     "evidence": 2,
+     "why": "前两句把构思与时间控制为相同，只改变书写工具，引出影响答题表现的可能因素。"
+    },
+    {
+     "stem": "What does a “weak argument” refer to?",
+     "options": [
+      "A broken pen",
+      "A slow computer",
+      "An unconvincing reason",
+      "An early start"
+     ],
+     "key": 2,
+     "evidence": 3,
+     "why": "论证有待补强。unconvincing 表示缺少说服力，reason 与 argument 在语境中对应。"
+    },
+    {
+     "stem": "Which view would the author support?",
+     "options": [
+      "Schools should consider access to practice",
+      "Every exam should use paper",
+      "Typing always improves ideas",
+      "Speed should decide every score"
+     ],
+     "key": 0,
+     "evidence": 8,
+     "why": "第 8 句提出选择工具前要考虑学生练习的机会。其余选项把有限判断扩大成绝对命题。"
+    }
+   ]
+  }
+ ],
+ "lex": {
+  "a": [
+   "一、一个",
+   "不定冠词，首次提到一个可数事物",
+   "one / a certain"
+  ],
+  "an": [
+   "一个",
+   "元音音素前的不定冠词",
+   "a single"
+  ],
+  "and": [
+   "和，接着",
+   "连接并列成分，也可连接条件和结果",
+   "as well as / then"
+  ],
+  "answer": [
+   "回答，答案",
+   "the answer to a question",
+   "response"
+  ],
+  "argument": [
+   "论证，论点",
+   "argue 去 e 加 ment",
+   "reasoning / case"
+  ],
+  "ask": [
+   "问，询问",
+   "ask 后可接疑问从句",
+   "inquire"
+  ],
+  "barrier": [
+   "障碍",
+   "barrier to doing 做某事的障碍",
+   "obstacle"
+  ],
+  "before": [
+   "在……之前",
+   "引导时间状语从句",
+   "prior to"
+  ],
+  "begins": [
+   "开始",
+   "begin 加 s，begin with 从……开始",
+   "starts"
+  ],
+  "better": [
+   "更好的",
+   "good 的比较级",
+   "superior / more effective"
+  ],
+  "by": [
+   "用，通过",
+   "by hand 手工，用手",
+   "by means of"
+  ],
+  "can": [
+   "能够，可能",
+   "情态动词，后接动词原形",
+   "be able to"
+  ],
+  "chance": [
+   "机会",
+   "a chance to do 做某事的机会",
+   "opportunity"
+  ],
+  "changes": [
+   "更换，改变",
+   "change 的第三人称单数",
+   "alters / switches"
+  ],
+  "check": [
+   "检查，核对",
+   "check an argument 审视论证",
+   "review"
+  ],
+  "clear": [
+   "清晰的，明确的",
+   "clear thinking 条理清晰的思维",
+   "well defined / lucid"
+  ],
+  "create": [
+   "造成，带来",
+   "名词 creation",
+   "produce / introduce"
+  ],
+  "depends": [
+   "取决于",
+   "depend 与 on 连用",
+   "is determined by"
+  ],
+  "does": [
+   "助动词",
+   "用于主语为第三人称单数的现在时疑问句",
+   "what does it measure ≈ what is assessed"
+  ],
+  "every": [
+   "每个，每一",
+   "every day 表有规律的重复",
+   "each"
+  ],
+  "exam": [
+   "考试",
+   "examination 的缩略形式",
+   "test"
+  ],
+  "explain": [
+   "解释",
+   "名词 explanation",
+   "make clear"
+  ],
+  "fair": [
+   "公平的",
+   "名词 fairness",
+   "just / equitable"
+  ],
+  "for": [
+   "对于，为",
+   "for somebody to do 表示动作由谁完成",
+   "in the case of"
+  ],
+  "goal": [
+   "目的",
+   "the goal is … 目标是……",
+   "aim / purpose"
+  ],
+  "had": [
+   "有过，得到过",
+   "have 的过去式及过去分词",
+   "had a chance ≈ got an opportunity"
+  ],
+  "hand": [
+   "手",
+   "by hand 用手书写",
+   "by hand ≈ manually"
+  ],
+  "has": [
+   "有，或用于完成时",
+   "have 的第三人称单数为 has，has had 表已有过",
+   "have a chance ≈ get an opportunity"
+  ],
+  "have": [
+   "有，或用于完成时",
+   "have 的第三人称单数为 has，has had 表已有过",
+   "have a chance ≈ get an opportunity"
+  ],
+  "higher": [
+   "较高的",
+   "high 加 er，a higher score 更高的成绩",
+   "greater"
+  ],
+  "idea": [
+   "想法，构思",
+   "an idea 一个想法",
+   "thought / concept"
+  ],
+  "if": [
+   "如果",
+   "引导条件或假设",
+   "suppose that"
+  ],
+  "imagine": [
+   "设想",
+   "名词 imagination",
+   "picture / suppose"
+  ],
+  "improve": [
+   "改进，完善",
+   "improve 加 ment 构成 improvement",
+   "make better"
+  ],
+  "is": [
+   "是，处于",
+   "be 的单数现在时，连接主语和表语",
+   "be 动词单数形式"
+  ],
+  "it": [
+   "它",
+   "联系场景判断所指的想法、学校或工具",
+   "the thing just mentioned"
+  ],
+  "keyboard": [
+   "键盘",
+   "key 键加 board 板，复合名词",
+   "typing device"
+  ],
+  "learn": [
+   "学习",
+   "learn to do 学会做某事",
+   "acquire the skill"
+  ],
+  "less": [
+   "较少，较低",
+   "little 的比较级，less than 少于",
+   "to a smaller degree"
+  ],
+  "little": [
+   "很少，几乎没有",
+   "修饰不可数名词，区别 a little 有一点",
+   "hardly any"
+  ],
+  "matter": [
+   "重要，有影响",
+   "作动词，matter less 表示重要性较低",
+   "be important"
+  ],
+  "may": [
+   "可能",
+   "情态动词，表示可能性而非确定",
+   "might"
+  ],
+  "mean": [
+   "意味着",
+   "mean 后接名词或从句，说明含义",
+   "imply / indicate"
+  ],
+  "meant": [
+   "本意是，旨在",
+   "mean 的过去分词，be meant to do",
+   "be intended to"
+  ],
+  "measure": [
+   "衡量，测量",
+   "measure 作动词，名词 measurement",
+   "assess / evaluate"
+  ],
+  "more": [
+   "更多，更加",
+   "more easily 为副词比较级",
+   "to a greater extent"
+  ],
+  "new": [
+   "新的",
+   "形容词，修饰 barrier",
+   "additional / fresh"
+  ],
+  "of": [
+   "……的",
+   "连接两个名词，表达所属、部分或内容",
+   "the tip of a wing ≈ a wing tip"
+  ],
+  "on": [
+   "取决于的对象",
+   "depend on 为固定搭配",
+   "depend on ≈ be determined by"
+  ],
+  "one": [
+   "一个，前述同类事物",
+   "替代可数名词单数，one … the other 表两者",
+   "the one mentioned"
+  ],
+  "or": [
+   "或者",
+   "连接两种备选解释",
+   "alternatively"
+  ],
+  "other": [
+   "另一个，其他的",
+   "the other 表两者中的另一个",
+   "remaining / different"
+  ],
+  "pen": [
+   "笔",
+   "a pen 可用来指代手写",
+   "writing instrument"
+  ],
+  "practice": [
+   "练习",
+   "此处是不可数名词，动词美式同形",
+   "training"
+  ],
+  "prepare": [
+   "准备",
+   "prepare for 为……准备，名词 preparation",
+   "get ready"
+  ],
+  "quality": [
+   "质量，水平",
+   "the quality of … 的质量",
+   "standard"
+  ],
+  "real": [
+   "实际的，真正的",
+   "real value 实际价值",
+   "actual / true"
+  ],
+  "reason": [
+   "理由，依据",
+   "reason 也可作动词“推理”",
+   "justification"
+  ],
+  "same": [
+   "相同的",
+   "常与 the 连用",
+   "identical"
+  ],
+  "school": [
+   "学校",
+   "此处还指校方",
+   "educational institution"
+  ],
+  "score": [
+   "分数",
+   "a higher score 更高的成绩",
+   "mark / grade"
+  ],
+  "second": [
+   "第二位",
+   "the second student 指使用键盘的人",
+   "the latter"
+  ],
+  "should": [
+   "应当",
+   "情态动词，表建议或判断",
+   "ought to"
+  ],
+  "simply": [
+   "仅仅，只是",
+   "simple 去 le 加 ly",
+   "merely / just"
+  ],
+  "speed": [
+   "速度",
+   "the speed of writing 书写速度",
+   "pace"
+  ],
+  "student": [
+   "学生",
+   "study 与学习相关，students 为复数",
+   "learner / learners"
+  ],
+  "students": [
+   "学生",
+   "study 与学习相关，students 为复数",
+   "learner / learners"
+  ],
+  "test": [
+   "测验，考试",
+   "名词或动词，a fair test 一场公平的测试",
+   "exam / assessment"
+  ],
+  "than": [
+   "比",
+   "接在比较级后面引出比较对象",
+   "compared with"
+  ],
+  "the": [
+   "这个，该",
+   "定冠词，标记听者能辨认的对象",
+   "the particular … in question"
+  ],
+  "thinking": [
+   "思维，思考",
+   "think 加 ing 作名词",
+   "reasoning"
+  ],
+  "time": [
+   "时间",
+   "time to do 做某事的时间",
+   "available period"
+  ],
+  "to": [
+   "到，或接动词原形",
+   "既可作介词，也可标记不定式",
+   "表目的时可改为 in order to"
+  ],
+  "tool": [
+   "工具",
+   "the tool 回指前文书写工具",
+   "instrument"
+  ],
+  "two": [
+   "两个",
+   "基数词，后接可数名词复数",
+   "a pair of"
+  ],
+  "use": [
+   "使用",
+   "uses 是 use 的第三人称单数",
+   "employ / make use of"
+  ],
+  "uses": [
+   "使用",
+   "uses 是 use 的第三人称单数",
+   "employ / make use of"
+  ],
+  "weak": [
+   "薄弱的",
+   "weak argument 缺乏说服力的论证",
+   "unconvincing"
+  ],
+  "what": [
+   "什么，哪种",
+   "what color 询问颜色",
+   "which"
+  ],
+  "while": [
+   "而，与此同时",
+   "并列两个对照的事实",
+   "whereas"
+  ],
+  "who": [
+   "谁",
+   "引导疑问从句并充当主语",
+   "which person"
+  ],
+  "with": [
+   "有，带有",
+   "with 后的名词可说明所具备的条件",
+   "having"
+  ],
+  "would": [
+   "将会，可能会",
+   "配合 if 表示假设的结果",
+   "would expect ≈ might anticipate"
+  ],
+  "writes": [
+   "书写",
+   "write 加 s，名词 writing",
+   "puts words on paper"
+  ],
+  "yet": [
+   "然而，可是",
+   "转折连词，提示重心变化",
+   "however / but"
+  ]
+ }
+}
