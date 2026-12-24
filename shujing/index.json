@@ -9,9 +9,9 @@
     }
   ],
   "apk": {
-    "versionName": "1.3.1",
-    "versionCode": 6,
-    "signed": "{\"format\":1,\"package\":\"cn.shujing.math2028\",\"versionCode\":6,\"versionName\":\"1.3.1\",\"sha256\":\"7c3e98c9c2bfc1c2513837314f3350c7f4fc877a36f1f93ac07c9eb81da7a1dc\",\"bytes\":4675253,\"prefix\":23780,\"patchBytes\":147921,\"patchSha256\":\"c1fb49d4eca72b3786ca1192a58a73d20d31b6175632f690809762edce8fd54f\",\"note\":\"新增 GitHub 应用内下载和安卓安装确认，支持自动切换线路及下载失败重试。保留两科进度。\",\"keep\":4468164,\"baseSha256\":\"e3bbd30e545c5f1a880f393b3f9ad5c3d2aa30ebfa55942caa73e20e2a8d6f87\"}",
-    "signature": "p1xXdNsp9qWp6uAohTvgL931nVh1LX9UMRqQE8wb0NS9r7SXeDwXZfmGXvlobR4D8KjmKWD3ew9Aqxzbpq9u5k3dVsAfQ2KV+FEAgRURLqWeM8NCku+wHSpJopaijfRvQOHP/YccZuaGaGjXpTYtuc3MouNQbr3Td9cvXjkW9NhmSZRsFmbNNdrGvhOZWrtLKz1aehn2HxrM+fJ0JtastIk9PEzKqK3+bGoiPWryrGHXD3asCn7fzCfAXnPc4UizPoiukDypx0eYmJriFr4VFrK6K/EacLZ3V33rmvk1kQ9rfYl/EC/ulbNsoOHoo5UeE2VF1GS55pQj3W9Y/5lIqJvaEPV0HrZjrTLESyqK5TiHhMSwwqg9An63D4gXpvT13dWl1QdShJ6pgP6q9UjWkkT/V786equ1rX2g62UJlD4YyZbfxRm5FZ0wGVtAMcA6rPWU6h3GIQDCvwcu8teREUpeJ8QM146ZFf1BFdNi2rWO4IwKFJgpEepq25YEWRr9"
+    "versionName": "1.3.2",
+    "versionCode": 7,
+    "signed": "{\"format\":1,\"package\":\"cn.shujing.math2028\",\"versionCode\":7,\"versionName\":\"1.3.2\",\"sha256\":\"edd834df3eefbab4f07dfe39aa5347b794bc5576261d820941b3d4f43a55c42d\",\"bytes\":4724405,\"prefix\":23780,\"patchBytes\":177913,\"patchSha256\":\"cb8be16fa9d8fa3d4ffecd5442f97565f24ab8fc6c2a309460ac4f8be4b2c3bf\",\"note\":\"英语二外刊改为原版阅读，标明媒体、署名、原文日期与网址。NASA 两篇可核对后离线精读，《卫报》直达原站。停用旧改编稿，保留生词和学习记录。\",\"keep\":4468164,\"baseSha256\":\"e3bbd30e545c5f1a880f393b3f9ad5c3d2aa30ebfa55942caa73e20e2a8d6f87\"}",
+    "signature": "Aa+xdTU+Raw2VMhlO8q3QwsyNyCZfpYBTwa+onPLVt05JioB1qSpEHsRGMC51sA2G90R6wxrZFovAzwU2qSiC3LdBP1p2yCRjKctHH3TuRrFjsRvYO93pxs9I6pTryJ0Keg28oopiszAIxS64tu5HJjZ92v3nxLxm3V4FX+3D+6bdovjQRYGkyoAHDTaIh74nNrsZfQ597JcfoiJBQefNKpt+7wNi0+kRZIzSHM0kknLmSVg0k32Cqo1tkaLH+KCLjbrPt8kih1IfvspRowoLVq3ppkaPkfl2fTZX0hT10YxioQHO9A1UAt2RbcUYP3fScCIYoAj8H/HPMPAFvdIGNepA9f7OF/x3Vn8Y41dnj4oep1jHSFUgg5jp3IO6oGyVcnNuNg92ybD/82B7T9OtPhGad1NIJ6uqLRiAiAUJGYqyR0v/51boI812UgggrteGbqUpE1A5Nq+TgWw70aNBybPSsdRuvvwwEsKRVLI9ZBhphTVr2FzDE8E658P2d7A"
   }
 }
